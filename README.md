@@ -16,25 +16,25 @@ Let $M$ mean that the chosen official made an incorrect decision, and let $K$ me
 
 Total probability and Bayes' rule give
 
-$$
+```math
 e=P(M)=P(M\cap K)+P(M\cap K^{\mathrm c}),
 \qquad
 P(K\mid M)=1-\frac{P(M\cap K^{\mathrm c})}{e}.
-$$
+```
 
 For $e>0$ and a validated actual-knowledge floor $P(K)\ge\kappa$,
 
-$$
+```math
 \boxed{P(K\mid M)\ge\max\left\{0,1-\frac{1-\kappa}{e}\right\}.}
-$$
+```
 
 **The bound is sharp:** a compatible joint distribution attains the endpoint. It requires no independence assumption between knowledge and error. The paper's Scandalous Certification Theorem combines valid guarantees from the evidence modules while accounting for their failure budgets.
 
 The conditional quantity above answers *what fraction of mistakes must coincide with knowledge?* The paper also defines the joint score $\mathrm{Scandalous}=100P(M\cap K)$, whose sharp compatible range under these inputs is
 
-$$
+```math
 100\max\{0,e+\kappa-1\}\le\mathrm{Scandalous}\le100e.
-$$
+```
 
 If $e=0$, the joint score is zero and the conditional probability is undefined.
 
