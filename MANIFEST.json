@@ -1,0 +1,34 @@
+{
+  ".gitignore": {
+    "bytes": 174,
+    "sha256": "b5fa2aedddc16358890791f076d322f3e687cf6dfb6754b4f16635bad155f0ec"
+  },
+  "CITATION.cff": {
+    "bytes": 502,
+    "sha256": "628855ca687a495b8ea8093912989f7db0feaac54390a79bdaa16b7096340f8b"
+  },
+  "README.md": {
+    "bytes": 8060,
+    "sha256": "37dbc6e9aea5b71cee96cd4acdf5e83d5dac854110705e9d26d900859a511b26"
+  },
+  "Scandalous.pdf": {
+    "bytes": 6197097,
+    "sha256": "24660bbba3097faa4a6fdb8b48d7149f851595f907e133f52786f2bc1b8fa1e1"
+  },
+  "Scandalous_LinkedIn_companion.pdf": {
+    "bytes": 2928602,
+    "sha256": "4699cf415abd9aa3000060eeb7a68b48e649409f910800d20494b78347c5b743"
+  },
+  "Scandalous_LinkedIn_companion.png": {
+    "bytes": 1646355,
+    "sha256": "07fed06192a092169e3c8217205a7ab44a8059c3fb03f11cce94249a087db83a"
+  },
+  "Scandalous_LinkedIn_visual_source.zip": {
+    "bytes": 6330878,
+    "sha256": "d5707a87a21433afe7785f556639cbe80e0e5163189747e26043676f11e82ee4"
+  },
+  "Scandalous_Overleaf.zip": {
+    "bytes": 10295208,
+    "sha256": "6e56fef16436d01cd3a7f01f3801ae3ae11f880f84fd46f455a389e336e3ed45"
+  }
+}
