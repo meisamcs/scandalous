@@ -4,7 +4,9 @@
 
 **How much error can lack of knowledge explain?** Scandalous develops a modular certification framework for answering that question from validated evidence about incorrect decisions and actual knowledge.
 
-**[Read the paper](Scandalous.pdf)** · **[Download the Overleaf project](Scandalous_Overleaf.zip)** · **[Download source, data and reproducibility code](Scandalous_Overleaf.zip)** · **[Download the infographic](Scandalous_LinkedIn_companion.png)**
+**[Open / download the full paper (69 pages)](https://raw.githubusercontent.com/meisamcs/scandalous/master/Scandalous.pdf)** · **[Download the Overleaf project](Scandalous_Overleaf.zip)** · **[Download source, data and reproducibility code](Scandalous_Overleaf.zip)** · **[Download the infographic](Scandalous_LinkedIn_companion.png)**
+
+If GitHub’s preview shows only the first page, use the direct full-PDF link above to access all **69 pages**.
 
 Meisam Mohammady · Research preprint, version 4.0 · 29 November 2026
 
@@ -42,7 +44,7 @@ If $e=0$, the joint score is zero and the conditional probability is undefined.
 
 The Laws of the Game and role-specific protocols define the required action. Verdict evidence must support the mistake probability; knowledge evidence must separately support actual knowledge at the decision time. Professional qualification or public disagreement alone does not certify that knowledge floor. The public match records therefore support observable audit comparisons and explicitly conditional case calculations, rather than measured individual intent.
 
-See the theoretical appendix in the paper and [the complete manuscript](Scandalous.pdf) for definitions, identification limits, sharpness proofs and the certification result.
+See the theoretical appendix in the paper and [the complete manuscript](https://raw.githubusercontent.com/meisamcs/scandalous/master/Scandalous.pdf) for definitions, identification limits, sharpness proofs and the certification result.
 
 ## Empirical evidence and its scope
 
@@ -64,7 +66,7 @@ The worked match studies explain the calculation, show how conclusions change wi
 
 | File | Contents |
 |---|---|
-| [Scandalous.pdf](Scandalous.pdf) | Complete 69-page preprint |
+| [Scandalous.pdf](https://raw.githubusercontent.com/meisamcs/scandalous/master/Scandalous.pdf) | Complete 69-page preprint |
 | [Scandalous_Overleaf.zip](Scandalous_Overleaf.zip) | 224-file project: editable LaTeX, bibliography, figures, factual data, source catalogs, analysis code and integrity manifests |
 | [Scandalous_LinkedIn_companion.png](Scandalous_LinkedIn_companion.png) | Latest infographic, ready to share |
 | [Scandalous_LinkedIn_companion.pdf](Scandalous_LinkedIn_companion.pdf) | Vector version of the infographic |
