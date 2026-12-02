@@ -67,7 +67,6 @@ The worked match studies explain the calculation, show how conclusions change wi
 | File | Contents |
 |---|---|
 | [Scandalous.pdf](https://raw.githubusercontent.com/meisamcs/scandalous/master/Scandalous.pdf) | Complete 69-page preprint |
-| [Scandalous_Overleaf.zip](Scandalous_Overleaf.zip) | 224-file project: editable LaTeX, bibliography, figures, factual data, source catalogs, analysis code and integrity manifests |
 | [Scandalous_LinkedIn_companion.png](Scandalous_LinkedIn_companion.png) | Latest infographic, ready to share |
 | [Scandalous_LinkedIn_companion.pdf](Scandalous_LinkedIn_companion.pdf) | Vector version of the infographic |
 | [Scandalous_LinkedIn_visual_source.zip](Scandalous_LinkedIn_visual_source.zip) | Reproducible Times Roman / STIX layout and neutral pitch artwork |
